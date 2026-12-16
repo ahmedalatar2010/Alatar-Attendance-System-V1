@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>الطلاب</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="students" data-title="الطلاب">
+  <main class="content" id="main">
+    <section class="page-head">
+      <div>
+        <h1>الطلاب</h1>
+        <p class="muted" id="countLine"></p>
+      </div>
+      <button type="button" class="btn btn-primary" id="addStudentBtn">+ إضافة طالب</button>
+    </section>
+
+    <section class="toolbar" aria-label="تصفية الطلاب">
+      <label class="field"><span>بحث</span>
+        <input type="search" id="q" placeholder="الاسم أو رقم الهاتف أو رقم ولي الأمر" autocomplete="off">
+      </label>
+      <label class="field"><span>الصف</span><select id="classFilter"></select></label>
+      <label class="field"><span>المجموعة</span><select id="groupFilter"></select></label>
+    </section>
+
+    <section class="card flush">
+      <div class="table-wrap" id="tableWrap"></div>
+    </section>
+  </main>
+
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/students.js"></script>
+</body>
+</html>

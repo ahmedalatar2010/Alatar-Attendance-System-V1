@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>السجلات</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="records" data-title="السجلات">
+  <main class="content" id="main">
+    <section class="page-head">
+      <div>
+        <h1>سجلات الحضور</h1>
+        <p class="muted" id="summaryLine"></p>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="toolbar" style="margin-bottom:.6rem">
+        <label class="field"><span>الصف</span><select id="fClass"></select></label>
+        <label class="field"><span>المجموعة</span><select id="fGroup"></select></label>
+        <label class="field"><span>الطالب</span><select id="fStudent"></select></label>
+        <label class="field"><span>الحالة</span>
+          <select id="fStatus">
+            <option value="">الكل</option>
+            <option value="present">حاضر</option>
+            <option value="absent">غائب</option>
+          </select>
+        </label>
+        <label class="field"><span>من تاريخ</span><input type="date" id="fFrom"></label>
+        <label class="field"><span>إلى تاريخ</span><input type="date" id="fTo"></label>
+      </div>
+      <div class="actions">
+        <button type="button" class="btn btn-sm" data-range="today">اليوم</button>
+        <button type="button" class="btn btn-sm" data-range="7">آخر 7 أيام</button>
+        <button type="button" class="btn btn-sm" data-range="30">آخر 30 يومًا</button>
+        <button type="button" class="btn btn-sm" data-range="all">كل الفترات</button>
+      </div>
+    </section>
+
+    <section class="card flush">
+      <div class="table-wrap" id="tableWrap"></div>
+    </section>
+    <div style="text-align:center" id="moreWrap" hidden>
+      <button type="button" class="btn" id="moreBtnRec">عرض المزيد</button>
+    </div>
+  </main>
+
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/records.js"></script>
+</body>
+</html>

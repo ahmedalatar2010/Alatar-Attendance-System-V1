@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>الإعدادات</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="settings" data-title="الإعدادات">
+  <main class="content" id="main">
+    <section class="page-head"><h1>الإعدادات</h1></section>
+
+    <form class="card" id="settingsForm" novalidate>
+      <div class="card-head"><h2>إعدادات عامة</h2></div>
+      <div class="form-row">
+        <label class="field"><span>اسم البرنامج</span><input name="appName" maxlength="40" required></label>
+        <label class="field"><span>اسم المدرس</span><input name="teacherName" maxlength="60"></label>
+        <label class="field"><span>الحد المسموح للغياب (أيام)</span>
+          <input name="absenceThreshold" inputmode="numeric" dir="ltr" required>
+          <small>يُنبَّه على أي طالب غاب أكثر من هذا العدد.</small>
+        </label>
+        <label class="field"><span>طريقة احتساب الغياب</span>
+          <select name="absenceMode">
+            <option value="total">إجمالي أيام الغياب</option>
+            <option value="consecutive">أيام الغياب المتتالية</option>
+          </select>
+        </label>
+      </div>
+      <button type="submit" class="btn btn-primary">حفظ الإعدادات</button>
+    </form>
+
+    <section class="card">
+      <div class="card-head"><h2>المظهر</h2></div>
+      <label class="switch"><input type="checkbox" id="darkSwitch"> الوضع الليلي</label>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h2>النسخ الاحتياطي</h2></div>
+      <p class="muted">البيانات محفوظة في هذا المتصفح فقط. احتفظ بنسخة احتياطية بشكل دوري، خصوصًا قبل مسح بيانات المتصفح.</p>
+      <div class="actions">
+        <button type="button" class="btn btn-primary" id="exportBtn">تصدير نسخة احتياطية</button>
+        <button type="button" class="btn" id="importBtn">استيراد نسخة احتياطية</button>
+        <input type="file" id="importFile" accept=".json,application/json" hidden>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h2>البيانات</h2></div>
+      <p class="muted" id="dataLine"></p>
+      <div class="actions">
+        <button type="button" class="btn" id="seedBtn">تحميل بيانات تجريبية</button>
+        <button type="button" class="btn" id="clearDemoBtn">حذف البيانات التجريبية</button>
+        <button type="button" class="btn btn-danger" id="resetBtn">حذف جميع البيانات</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/settings.js"></script>
+</body>
+</html>

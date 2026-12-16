@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تفاصيل الطالب</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="student" data-title="تفاصيل الطالب">
+  <main class="content" id="main">
+    <div id="notFound" hidden></div>
+
+    <div id="detail" hidden>
+      <section class="page-head">
+        <div>
+          <h1 id="sName"></h1>
+          <p class="muted" id="sClassGroup"></p>
+        </div>
+        <div class="actions">
+          <a class="btn" id="editLink" href="students.html">تعديل البيانات</a>
+          <a class="btn btn-primary" href="students.html">كل الطلاب</a>
+        </div>
+      </section>
+
+      <div id="flagBox" class="card notice" hidden></div>
+
+      <section class="card">
+        <div class="card-head"><h2>بيانات الطالب</h2></div>
+        <div class="form-row">
+          <div class="field"><span>هاتف الطالب</span><div id="sPhone"></div></div>
+          <div class="field"><span>هاتف ولي الأمر</span><div id="sParent"></div></div>
+          <div class="field"><span>تاريخ الإضافة</span><div id="sCreated"></div></div>
+          <div class="field"><span>ملاحظات</span><div id="sNotes"></div></div>
+        </div>
+      </section>
+
+      <section>
+        <h2 style="margin-bottom:.6rem">الحضور</h2>
+        <div class="grid grid-stats" id="attStats"></div>
+        <section class="card flush">
+          <div class="table-wrap" id="attTable"></div>
+        </section>
+      </section>
+
+      <section>
+        <h2 style="margin:1rem 0 .6rem">الامتحانات</h2>
+        <section class="card flush">
+          <div class="table-wrap" id="examTable"></div>
+        </section>
+      </section>
+    </div>
+  </main>
+
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/student.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>الامتحانات</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="exams" data-title="الامتحانات">
+  <main class="content" id="main">
+
+    <!-- قائمة الامتحانات -->
+    <section id="listView">
+      <div class="page-head">
+        <h1>الامتحانات</h1>
+        <button type="button" class="btn btn-primary" id="addExamBtn">+ إضافة امتحان</button>
+      </div>
+      <div class="toolbar">
+        <label class="field"><span>الصف</span><select id="classFilter"></select></label>
+      </div>
+      <div id="examList"></div>
+    </section>
+
+    <!-- تسجيل الدرجات -->
+    <section id="gradesView" hidden>
+      <div class="page-head">
+        <div>
+          <h1 id="gTitle"></h1>
+          <p class="muted" id="gMeta"></p>
+        </div>
+        <a class="btn" href="exams.html">رجوع إلى الامتحانات</a>
+      </div>
+      <div class="grid grid-stats" id="gSummary"></div>
+      <section class="card">
+        <div id="gRows"></div>
+      </section>
+      <div class="savebar">
+        <span class="muted small">اترك الدرجة فارغة إذا لم يُسجَّل للطالب درجة.</span>
+        <button type="button" class="btn btn-primary" id="saveGrades">حفظ الدرجات</button>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/exams.js"></script>
+</body>
+</html>

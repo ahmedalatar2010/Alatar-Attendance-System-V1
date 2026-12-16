@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>الرئيسية</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="index" data-title="الرئيسية">
+  <main class="content" id="main">
+    <section class="page-head">
+      <div>
+        <h1 id="greeting">مرحبًا</h1>
+        <p class="muted" id="todayLine"></p>
+      </div>
+      <a class="btn btn-primary" href="attendance.html">تسجيل حضور اليوم</a>
+    </section>
+
+    <section class="card notice" id="emptyBanner" hidden>
+      <h2>ابدأ من هنا</h2>
+      <p>لا توجد بيانات بعد. أضف صفًا ثم مجموعة ثم الطلاب، أو جرّب البرنامج ببيانات تجريبية.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="classes.html">إضافة صف ومجموعة</a>
+        <button type="button" class="btn" id="seedBtn">تحميل بيانات تجريبية</button>
+      </div>
+    </section>
+
+    <section class="grid grid-stats" aria-label="ملخص اليوم">
+      <article class="stat">
+        <div class="stat-value" id="statStudents">0</div>
+        <div class="stat-label">إجمالي الطلاب</div>
+      </article>
+      <article class="stat stat-ok">
+        <div class="stat-value" id="statPresent">0</div>
+        <div class="stat-label">حاضر اليوم</div>
+      </article>
+      <article class="stat stat-bad">
+        <div class="stat-value" id="statAbsent">0</div>
+        <div class="stat-label">غائب اليوم</div>
+      </article>
+      <article class="stat stat-warn">
+        <div class="stat-value" id="statFlagged">0</div>
+        <div class="stat-label" id="flaggedLabel">غياب أكثر من 3 أيام</div>
+      </article>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>حضور اليوم</h2>
+        <span class="muted small" id="todayNote"></span>
+      </div>
+      <div class="ratio" id="todayBar" role="img" aria-label="نسبة الحضور اليوم"></div>
+    </section>
+
+    <section aria-label="الأقسام">
+      <div class="quick">
+        <a class="primary" href="attendance.html"><span aria-hidden="true">✅</span>تسجيل الحضور</a>
+        <a href="students.html"><span aria-hidden="true">👥</span>الطلاب</a>
+        <a href="classes.html"><span aria-hidden="true">🏫</span>الصفوف والمجموعات</a>
+        <a href="exams.html"><span aria-hidden="true">📝</span>الامتحانات</a>
+        <a href="records.html"><span aria-hidden="true">📋</span>السجلات</a>
+        <a href="statistics.html"><span aria-hidden="true">📊</span>الإحصائيات</a>
+        <a href="settings.html"><span aria-hidden="true">⚙️</span>الإعدادات</a>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:1rem">
+      <div class="card-head">
+        <h2>طلاب يحتاجون متابعة</h2>
+        <a href="statistics.html" class="small">عرض الإحصائيات</a>
+      </div>
+      <div id="flaggedList"></div>
+    </section>
+  </main>
+
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>
